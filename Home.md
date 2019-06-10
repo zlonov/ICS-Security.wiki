@@ -1,9 +1,10 @@
 Welcome to the ICS-Security wiki!
 
-# Стандарты
+# Стандарты и рекомендации
 * NIST: Draft NISTIR 8183A [[Cybersecurity Framework Manufacturing Profile Low Security Level Example Implementations Guide|Cybersecurity-Framework-Manufacturing-Profile-Low-Security-Level-Example-Implementations-Guide]]
 * ENISA: [Good Practices for Security of Internet of Things in the context of Smart Manufacturing](https://www.enisa.europa.eu/publications/good-practices-for-security-of-iot)
 * ENISA: [Industry 4.0 - Cybersecurity Challenges and Recommendations](https://www.enisa.europa.eu/publications/industry-4-0-cybersecurity-challenges-and-recommendations)
+* ENISA: [IoT Security Standards Gap Analysis](https://www.enisa.europa.eu/publications/iot-security-standards-gap-analysis)
 
 # Материалы для начинающих
 
