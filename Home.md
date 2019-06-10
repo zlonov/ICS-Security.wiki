@@ -5,6 +5,7 @@ Welcome to the ICS-Security wiki!
 * ENISA: [Good Practices for Security of Internet of Things in the context of Smart Manufacturing](https://www.enisa.europa.eu/publications/good-practices-for-security-of-iot)
 * ENISA: [Industry 4.0 - Cybersecurity Challenges and Recommendations](https://www.enisa.europa.eu/publications/industry-4-0-cybersecurity-challenges-and-recommendations)
 * ENISA: [IoT Security Standards Gap Analysis](https://www.enisa.europa.eu/publications/iot-security-standards-gap-analysis)
+* ISA: [[ISA-62443-4-2, Security for Industrial Automation and Control Systems: Technical Security Requirements for IACS Components|Security-for-Industrial-Automation-and-Control-Systems:-Technical-Security-Requirements-for-IACS-Components]]
 
 # Материалы для начинающих
 
