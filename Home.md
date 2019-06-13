@@ -1,4 +1,5 @@
-Welcome to the ICS-Security wiki!
+**Добро пожаловать на официальный wiki-ресурс сообщества [RUSCADASEC](https://www.ruscadasec.ru)!**
+
 
 # Стандарты и рекомендации
 * NIST: Draft NISTIR 8183A [[Cybersecurity Framework Manufacturing Profile Low Security Level Example Implementations Guide|Cybersecurity-Framework-Manufacturing-Profile-Low-Security-Level-Example-Implementations-Guide]]
