@@ -11,6 +11,7 @@
 # Стандарты и рекомендации
 * NIST: Draft NISTIR 8183A [[Cybersecurity Framework Manufacturing Profile Low Security Level Example Implementations Guide|Cybersecurity-Framework-Manufacturing-Profile-Low-Security-Level-Example-Implementations-Guide]]
 * NIST: Draft [Detecting and Protecting Against Data Integrity Attacks in Industrial Control Systems Environments](https://www.nccoe.nist.gov/projects/use-cases/manufacturing/detecting-protecting-industrial-control-systems)
+* NIST: NISTIR 8228 [Considerations for Managing Internet of Things (IoT) Cybersecurity and Privacy Risks](https://www.nist.gov/publications/considerations-managing-internet-things-iot-cybersecurity-and-privacy-risks)
 * ENISA: [Good Practices for Security of Internet of Things in the context of Smart Manufacturing](https://www.enisa.europa.eu/publications/good-practices-for-security-of-iot)
 * ENISA: [Industry 4.0 - Cybersecurity Challenges and Recommendations](https://www.enisa.europa.eu/publications/industry-4-0-cybersecurity-challenges-and-recommendations)
 * ENISA: [IoT Security Standards Gap Analysis](https://www.enisa.europa.eu/publications/iot-security-standards-gap-analysis)
